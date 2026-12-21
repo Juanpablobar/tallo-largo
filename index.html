@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tallo Largo, florería en Querétaro</title>
+<meta name="description" content="Arma tu ramo flor por flor, mándalo hoy mismo en Querétaro o déjanos las flores de tu boda, tu oficina o tu taller del sábado.">
+<meta property="og:title" content="Tallo Largo, florería en Querétaro">
+<meta property="og:description" content="Arma tu ramo flor por flor y te lo llevamos hoy mismo.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:url" content="https://juanpablobar.github.io/tallo-largo/">
+<meta property="og:image" content="https://juanpablobar.github.io/tallo-largo/portada.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#9ccaf2">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Parkinsans:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<script src="flores.js"></script>
+<a class="salto" href="#contenido">Saltar al contenido</a>
+
+<header class="barra" id="barra">
+  <a class="marca" href="#inicio"><svg viewBox="-60 -60 120 120" aria-hidden="true"><use href="#f-anemona" x="-60" y="-60" width="120" height="120"/></svg>Tallo Largo</a>
+  <button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menú</button>
+  <nav id="nav" aria-label="Principal">
+    <a href="#ramo">Arma tu ramo</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#temporada">Temporada</a>
+    <a href="#entregas">Entregas</a>
+    <a href="#visitanos">Visítanos</a>
+  </nav>
+</header>
+
+<main id="contenido">
+<section class="portada" id="inicio">
+  <div class="saludo">
+    <h1>Flores frescas, elegidas tallo por tallo</h1>
+    <p>Somos una florería de barrio en Querétaro. Arma tu ramo aquí mismo y, si pides antes de las 2 de la tarde, lo entregamos hoy.</p>
+    <p class="acciones"><a class="boton" href="#ramo">Armar mi ramo</a><a class="boton claro" href="#servicios">Ver qué hacemos</a></p>
+  </div>
+  <div class="campo" id="campo"></div>
+  <p class="pista">Toca una flor para sumarla a tu ramo</p>
+</section>
+
+<section class="banda" id="ramo">
+  <div class="ancho armador">
+    <div class="mesa">
+      <svg id="lienzo" viewBox="0 0 520 640" role="img" aria-label="Vista previa de tu ramo"></svg>
+    </div>
+    <div class="controles">
+      <h2>Arma tu ramo</h2>
+      <p>Empieza con una de nuestras mezclas o desde cero. Caben hasta 24 tallos; el papel, el listón y la tarjeta van incluidos.</p>
+      <div class="chips" id="mezclas" role="group" aria-label="Mezclas para empezar"></div>
+      <ul class="tallos" id="tallos"></ul>
+      <fieldset class="papeles"><legend>Papel</legend><div id="papeles"></div></fieldset>
+      <label for="nota">Mensaje para la tarjeta</label>
+      <textarea id="nota" rows="2" maxlength="140" placeholder="Por ejemplo: Feliz cumpleaños, abuela"></textarea>
+      <div class="cuenta">
+        <p aria-live="polite"><strong id="total">$0</strong><span id="cuantos"></span></p>
+        <button class="boton" id="pedir" type="button">Revisar pedido</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="banda servicios" id="servicios">
+  <div class="ancho">
+    <h2>Todo lo que podemos hacer con flores</h2>
+    <div class="mosaico">
+      <article class="rosa doble"><svg class="flor" aria-hidden="true"><use href="#f-dalia"/></svg>
+        <h3>Bodas y eventos</h3>
+        <p>Ramo de novia, centros de mesa, arcos y montaje. Hacemos una prueba de color antes de cerrar y recogemos todo al terminar.</p>
+        <p class="dato">Desde $6,500. Aparta con 6 semanas.</p></article>
+      <article class="amarillo"><svg class="flor" aria-hidden="true"><use href="#f-girasol"/></svg>
+        <h3>Ramos del día</h3>
+        <p>Los armamos cada mañana con lo mejor que llegó. Pasas, eliges y te lo llevas.</p>
+        <p class="dato">Desde $220</p></article>
+      <article class="lila"><svg class="flor" aria-hidden="true"><use href="#f-tulipan"/></svg>
+        <h3>Suscripción</h3>
+        <p>Flores nuevas cada semana o cada quincena. Pausas o cancelas cuando quieras.</p>
+        <p class="dato">Desde $290 por entrega</p></article>
+      <article class="blanco"><svg class="flor" aria-hidden="true"><use href="#f-eucalipto"/></svg>
+        <h3>Oficinas y restaurantes</h3>
+        <p>Arreglos para recepción y mesas, con cambio semanal, floreros prestados y factura.</p>
+        <p class="dato">Desde $1,800 al mes</p></article>
+      <article class="naranja"><svg class="flor" aria-hidden="true"><use href="#f-cempasuchil"/></svg>
+        <h3>Talleres</h3>
+        <p>El primer sábado de cada mes. Dos horas, diez personas, y te llevas lo que hiciste.</p>
+        <p class="dato">$650 con material</p></article>
+      <article class="verde doble"><svg class="flor" aria-hidden="true"><use href="#f-margarita"/></svg>
+        <h3>Condolencias</h3>
+        <p>Coronas y arreglos sobrios, entregados directo en la funeraria. Cuéntanos a quién despiden y nosotros cuidamos el resto, incluida la cinta con el mensaje.</p>
+        <p class="dato">Desde $950. Listo en 4 horas.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="banda temporada" id="temporada">
+  <div class="ancho">
+    <h2 id="ahora">Qué florece y cuándo</h2>
+    <p>Las flores de temporada duran más y salen el mismo día. Las demás las conseguimos bajo pedido, con 3 días de anticipación. Los meses son aproximados.</p>
+    <div class="calendario" id="calendario"></div>
+  </div>
+</section>
+
+<section class="banda entregas" id="entregas">
+  <div class="ancho dos">
+    <div>
+      <h2>Lo llevamos en bici o en camioneta</h2>
+      <p>Pide antes de las 14:00 y llega el mismo día, de lunes a sábado. Te mandamos una foto del ramo antes de que salga.</p>
+      <table>
+        <thead><tr><th scope="col">Zona</th><th scope="col">Tiempo</th><th scope="col">Envío</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Centro Histórico</th><td>1 a 2 h</td><td>Gratis</td></tr>
+          <tr><th scope="row">Álamos y Juriquilla</th><td>2 a 3 h</td><td>$60</td></tr>
+          <tr><th scope="row">El Refugio y Milenio</th><td>2 a 4 h</td><td>$80</td></tr>
+          <tr><th scope="row">Corregidora</th><td>3 a 4 h</td><td>$90</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <svg class="bici" id="bici" viewBox="0 0 560 420" role="img" aria-label="Bicicleta de reparto con una caja llena de flores"></svg>
+  </div>
+</section>
+
+<section class="banda cuidados">
+  <div class="ancho dos">
+    <h2>Haz que te duren más</h2>
+    <div>
+      <details open><summary>¿Qué hago al recibir el ramo?</summary><p>Corta 2 cm de cada tallo en diagonal, quita las hojas que queden bajo el agua y ponlo en un florero limpio.</p></details>
+      <details><summary>¿Cada cuándo cambio el agua?</summary><p>Cada dos días. Aprovecha para volver a cortar un poco los tallos.</p></details>
+      <details><summary>¿Dónde lo pongo?</summary><p>En un lugar fresco, sin sol directo y lejos del frutero: la fruta madura suelta etileno, que marchita las flores.</p></details>
+      <details><summary>¿Son seguras para mis mascotas?</summary><p>No todas. El tulipán, por ejemplo, es tóxico para gatos y perros. Avísanos si tienes mascotas y te sugerimos otra mezcla.</p></details>
+      <details><summary>¿Y si algo llega maltratado?</summary><p>Mándanos una foto durante las primeras 24 horas y te lo reponemos.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="banda visita" id="visitanos">
+  <div class="ancho dos">
+    <svg class="local" id="local" viewBox="0 0 600 440" role="img" aria-label="Fachada de la florería con toldo a rayas y cubetas de flores"></svg>
+    <div>
+      <h2>Ven a oler antes de elegir</h2>
+      <p class="estado" id="estado"></p>
+      <h3>Tienda del Centro</h3>
+      <p>Calle Jazmín 48, Centro Histórico, Querétaro<br>Lunes a sábado de 9:00 a 19:30, domingo de 10:00 a 15:00</p>
+      <h3>Taller de Juriquilla</h3>
+      <p>Paseo de las Dalias 210, local 3<br>Bodas, eventos y talleres, con cita</p>
+      <h3>Escríbenos</h3>
+      <p>hola@tallolargo.example<br>442 555 0148</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="pie">
+  <p class="firma">Tallo Largo</p>
+  <p>Sitio de demostración. La florería, sus direcciones, precios y datos de contacto son ficticios.</p>
+  <div class="hilera" id="hilera" aria-hidden="true"></div>
+</footer>
+
+<dialog id="recibo" aria-labelledby="recibo-t">
+  <h2 id="recibo-t">Tu ramo</h2>
+  <pre id="detalle"></pre>
+  <p>Este sitio es una demostración: no se cobra ni se envía nada.</p>
+  <p class="acciones"><button class="boton" id="copiar" type="button">Copiar pedido</button><button class="boton linea" id="cerrar" type="button">Seguir armando</button></p>
+</dialog>
+<div class="aviso" id="aviso" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
