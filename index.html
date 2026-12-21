@@ -10,17 +10,18 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_MX">
 <meta property="og:url" content="https://juanpablobar.github.io/tallo-largo/">
-<meta property="og:image" content="https://juanpablobar.github.io/tallo-largo/portada.png">
+<meta property="og:image" content="https://juanpablobar.github.io/tallo-largo/portada.png?v=2">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#9ccaf2">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://images.unsplash.com">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Parkinsans:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="estilos.css">
+<link rel="stylesheet" href="estilos.css?v=2">
 </head>
 <body>
-<script src="flores.js"></script>
+<script src="flores.js?v=2"></script>
 <a class="salto" href="#contenido">Saltar al contenido</a>
 
 <header class="barra" id="barra">
@@ -37,23 +38,32 @@
 
 <main id="contenido">
 <section class="portada" id="inicio">
+  <img src="https://images.unsplash.com/photo-1589244159943-460088ed5c92?w=2400&amp;q=75&amp;auto=format" srcset="https://images.unsplash.com/photo-1589244159943-460088ed5c92?w=900&amp;q=75&amp;auto=format 900w, https://images.unsplash.com/photo-1589244159943-460088ed5c92?w=1600&amp;q=75&amp;auto=format 1600w, https://images.unsplash.com/photo-1589244159943-460088ed5c92?w=2400&amp;q=75&amp;auto=format 2400w" sizes="100vw" alt="Cubetas de lámina con rosas, peonías y flores de temporada frente a una florería" fetchpriority="high">
   <div class="saludo">
     <h1>Flores frescas, elegidas tallo por tallo</h1>
     <p>Somos una florería de barrio en Querétaro. Arma tu ramo aquí mismo y, si pides antes de las 2 de la tarde, lo entregamos hoy.</p>
     <p class="acciones"><a class="boton" href="#ramo">Armar mi ramo</a><a class="boton claro" href="#servicios">Ver qué hacemos</a></p>
   </div>
-  <div class="campo" id="campo"></div>
-  <p class="pista">Toca una flor para sumarla a tu ramo</p>
 </section>
 
 <section class="banda" id="ramo">
   <div class="ancho armador">
     <div class="mesa">
-      <svg id="lienzo" viewBox="0 0 520 640" role="img" aria-label="Vista previa de tu ramo"></svg>
+      <svg id="lienzo" viewBox="0 120 1000 1290" preserveAspectRatio="xMidYMin slice" role="img" aria-label="Vista previa de tu ramo, envuelto y sostenido con la mano">
+        <defs><clipPath id="papel"><path d="M268 679L325 658L345 682L395 738L448 800L490 845L545 803L600 770L632 732L660 692L746 690L740 780L720 840L700 882L681 905L681 922L632 985L625 1000L603 1030L552 1055L500 1065L468 1090L455 1080L405 1030L401 1010L365 990L310 920L292 850L280 760Z"/></clipPath><clipPath id="hojas"><path d="M345 682L395 738L448 800L490 845L545 803L600 770L632 732L640 705L560 700L500 690L440 700L400 690Z"/></clipPath>
+          <linearGradient id="desvanece" x1="0" y1="0" x2="0" y2="1"><stop offset=".84" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="muro"><rect width="1000" height="880" fill="url(#desvanece)"/></mask></defs>
+        <image href="https://images.unsplash.com/photo-1557925923-6885735abfb1?w=1000&amp;q=75&amp;auto=format" width="1000" height="1497"/>
+        <g mask="url(#muro)"><svg width="1000" height="880" viewBox="0 0 1000 330" preserveAspectRatio="none"><image href="https://images.unsplash.com/photo-1557925923-6885735abfb1?w=1000&amp;q=75&amp;auto=format" width="1000" height="1497"/></svg></g>
+        <image href="https://images.unsplash.com/photo-1557925923-6885735abfb1?w=1000&amp;q=75&amp;auto=format" width="1000" height="1497" clip-path="url(#hojas)"/>
+        <g id="flores"></g>
+        <image href="https://images.unsplash.com/photo-1557925923-6885735abfb1?w=1000&amp;q=75&amp;auto=format" width="1000" height="1497" clip-path="url(#papel)"/>
+        <path id="tinte" d="M268 679L325 658L345 682L395 738L448 800L490 845L545 803L600 770L632 732L660 692L746 690L740 780L720 840L700 882L681 905L681 922L632 985L625 1000L603 1030L552 1055L500 1065L468 1090L455 1080L405 1030L401 1010L365 990L310 920L292 850L280 760ZM455 1150L480 1130L530 1140L570 1200L582 1250L592 1300L608 1364L550 1375L500 1365L455 1362L410 1345L384 1330L400 1270L412 1200L450 1190Z" fill="none"/>
+        <text id="vacio" x="500" y="470" text-anchor="middle" font-size="44" font-weight="600" fill="#0f2f22">Elige tu primera flor</text>
+      </svg>
     </div>
     <div class="controles">
       <h2>Arma tu ramo</h2>
-      <p>Empieza con una de nuestras mezclas o desde cero. Caben hasta 24 tallos; el papel, el listón y la tarjeta van incluidos.</p>
+      <p>Empieza con una de nuestras mezclas o desde cero. Caben hasta 24 tallos; el papel, el cordel y la tarjeta van incluidos.</p>
       <div class="chips" id="mezclas" role="group" aria-label="Mezclas para empezar"></div>
       <ul class="tallos" id="tallos"></ul>
       <fieldset class="papeles"><legend>Papel</legend><div id="papeles"></div></fieldset>
@@ -71,27 +81,27 @@
   <div class="ancho">
     <h2>Todo lo que podemos hacer con flores</h2>
     <div class="mosaico">
-      <article class="rosa doble"><svg class="flor" aria-hidden="true"><use href="#f-dalia"/></svg>
+      <article class="doble"><img src="https://images.unsplash.com/photo-1529636798458-92182e662485?w=1000&amp;q=75&amp;auto=format" srcset="https://images.unsplash.com/photo-1529636798458-92182e662485?w=500&amp;q=75&amp;auto=format 500w, https://images.unsplash.com/photo-1529636798458-92182e662485?w=1000&amp;q=75&amp;auto=format 1000w" sizes="(max-width:560px) 100vw, (max-width:1080px) 50vw, 40vw" alt="Arco de boda con rosas y telas blancas al aire libre" loading="lazy">
         <h3>Bodas y eventos</h3>
         <p>Ramo de novia, centros de mesa, arcos y montaje. Hacemos una prueba de color antes de cerrar y recogemos todo al terminar.</p>
         <p class="dato">Desde $6,500. Aparta con 6 semanas.</p></article>
-      <article class="amarillo"><svg class="flor" aria-hidden="true"><use href="#f-girasol"/></svg>
+      <article><img src="https://images.unsplash.com/photo-1706796204047-42799881e989?w=1000&amp;q=75&amp;auto=format" srcset="https://images.unsplash.com/photo-1706796204047-42799881e989?w=500&amp;q=75&amp;auto=format 500w, https://images.unsplash.com/photo-1706796204047-42799881e989?w=1000&amp;q=75&amp;auto=format 1000w" sizes="(max-width:560px) 100vw, (max-width:1080px) 50vw, 40vw" alt="Ramos de rosas y claveles en tonos rosas" loading="lazy">
         <h3>Ramos del día</h3>
         <p>Los armamos cada mañana con lo mejor que llegó. Pasas, eliges y te lo llevas.</p>
         <p class="dato">Desde $220</p></article>
-      <article class="lila"><svg class="flor" aria-hidden="true"><use href="#f-tulipan"/></svg>
+      <article><img src="https://images.unsplash.com/photo-1567696153798-9111f9cd3d0d?w=1000&amp;q=75&amp;auto=format" srcset="https://images.unsplash.com/photo-1567696153798-9111f9cd3d0d?w=500&amp;q=75&amp;auto=format 500w, https://images.unsplash.com/photo-1567696153798-9111f9cd3d0d?w=1000&amp;q=75&amp;auto=format 1000w" sizes="(max-width:560px) 100vw, (max-width:1080px) 50vw, 40vw" alt="Una mano entrega un ramo con girasol envuelto en papel kraft" loading="lazy">
         <h3>Suscripción</h3>
         <p>Flores nuevas cada semana o cada quincena. Pausas o cancelas cuando quieras.</p>
         <p class="dato">Desde $290 por entrega</p></article>
-      <article class="blanco"><svg class="flor" aria-hidden="true"><use href="#f-eucalipto"/></svg>
+      <article><img src="https://images.unsplash.com/photo-1600965179508-39dd354729ce?w=1000&amp;q=75&amp;auto=format" srcset="https://images.unsplash.com/photo-1600965179508-39dd354729ce?w=500&amp;q=75&amp;auto=format 500w, https://images.unsplash.com/photo-1600965179508-39dd354729ce?w=1000&amp;q=75&amp;auto=format 1000w" sizes="(max-width:560px) 100vw, (max-width:1080px) 50vw, 40vw" alt="Centro de mesa con flores blancas entre copas" loading="lazy">
         <h3>Oficinas y restaurantes</h3>
         <p>Arreglos para recepción y mesas, con cambio semanal, floreros prestados y factura.</p>
         <p class="dato">Desde $1,800 al mes</p></article>
-      <article class="naranja"><svg class="flor" aria-hidden="true"><use href="#f-cempasuchil"/></svg>
+      <article><img src="https://images.unsplash.com/photo-1628927124199-a8a2a5394392?w=1000&amp;q=75&amp;auto=format" srcset="https://images.unsplash.com/photo-1628927124199-a8a2a5394392?w=500&amp;q=75&amp;auto=format 500w, https://images.unsplash.com/photo-1628927124199-a8a2a5394392?w=1000&amp;q=75&amp;auto=format 1000w" sizes="(max-width:560px) 100vw, (max-width:1080px) 50vw, 40vw" alt="Mesa de madera con flores, listones y herramientas de taller" loading="lazy">
         <h3>Talleres</h3>
         <p>El primer sábado de cada mes. Dos horas, diez personas, y te llevas lo que hiciste.</p>
         <p class="dato">$650 con material</p></article>
-      <article class="verde doble"><svg class="flor" aria-hidden="true"><use href="#f-margarita"/></svg>
+      <article class="doble"><img src="https://images.unsplash.com/photo-1669240728303-305faaf6abf8?w=1000&amp;q=75&amp;auto=format" srcset="https://images.unsplash.com/photo-1669240728303-305faaf6abf8?w=500&amp;q=75&amp;auto=format 500w, https://images.unsplash.com/photo-1669240728303-305faaf6abf8?w=1000&amp;q=75&amp;auto=format 1000w" sizes="(max-width:560px) 100vw, (max-width:1080px) 50vw, 40vw" alt="Lirios blancos sobre fondo oscuro" loading="lazy">
         <h3>Condolencias</h3>
         <p>Coronas y arreglos sobrios, entregados directo en la funeraria. Cuéntanos a quién despiden y nosotros cuidamos el resto, incluida la cinta con el mensaje.</p>
         <p class="dato">Desde $950. Listo en 4 horas.</p></article>
@@ -122,18 +132,18 @@
         </tbody>
       </table>
     </div>
-    <svg class="bici" id="bici" viewBox="0 0 560 420" role="img" aria-label="Bicicleta de reparto con una caja llena de flores"></svg>
+    <img src="https://images.unsplash.com/photo-1542647022251-5e1741a001d0?w=900&amp;q=75&amp;auto=format" srcset="https://images.unsplash.com/photo-1542647022251-5e1741a001d0?w=500&amp;q=75&amp;auto=format 500w, https://images.unsplash.com/photo-1542647022251-5e1741a001d0?w=900&amp;q=75&amp;auto=format 900w" sizes="(max-width:820px) 100vw, 50vw" alt="Bicicleta blanca con una canasta llena de flores color durazno" class="foto" loading="lazy">
   </div>
 </section>
 
 <section class="banda cuidados">
   <div class="ancho dos">
-    <h2>Haz que te duren más</h2>
+    <div><h2>Haz que te duren más</h2><img src="https://images.unsplash.com/photo-1581078000759-ea6753bc3e13?w=900&amp;q=75&amp;auto=format" srcset="https://images.unsplash.com/photo-1581078000759-ea6753bc3e13?w=500&amp;q=75&amp;auto=format 500w, https://images.unsplash.com/photo-1581078000759-ea6753bc3e13?w=900&amp;q=75&amp;auto=format 900w" sizes="(max-width:820px) 100vw, 50vw" alt="Tijeras, papel y dalias sobre una mesa blanca" class="foto ancha" loading="lazy"></div>
     <div>
       <details open><summary>¿Qué hago al recibir el ramo?</summary><p>Corta 2 cm de cada tallo en diagonal, quita las hojas que queden bajo el agua y ponlo en un florero limpio.</p></details>
       <details><summary>¿Cada cuándo cambio el agua?</summary><p>Cada dos días. Aprovecha para volver a cortar un poco los tallos.</p></details>
       <details><summary>¿Dónde lo pongo?</summary><p>En un lugar fresco, sin sol directo y lejos del frutero: la fruta madura suelta etileno, que marchita las flores.</p></details>
-      <details><summary>¿Son seguras para mis mascotas?</summary><p>No todas. El tulipán, por ejemplo, es tóxico para gatos y perros. Avísanos si tienes mascotas y te sugerimos otra mezcla.</p></details>
+      <details><summary>¿Son seguras para mis mascotas?</summary><p>No todas. Los lirios son muy peligrosos para los gatos, y el tulipán es tóxico para gatos y perros. Avísanos si tienes mascotas y te sugerimos otra mezcla.</p></details>
       <details><summary>¿Y si algo llega maltratado?</summary><p>Mándanos una foto durante las primeras 24 horas y te lo reponemos.</p></details>
     </div>
   </div>
@@ -141,7 +151,7 @@
 
 <section class="banda visita" id="visitanos">
   <div class="ancho dos">
-    <svg class="local" id="local" viewBox="0 0 600 440" role="img" aria-label="Fachada de la florería con toldo a rayas y cubetas de flores"></svg>
+    <img src="https://images.unsplash.com/photo-1531058240690-006c446962d8?w=1200&amp;q=75&amp;auto=format" srcset="https://images.unsplash.com/photo-1531058240690-006c446962d8?w=700&amp;q=75&amp;auto=format 700w, https://images.unsplash.com/photo-1531058240690-006c446962d8?w=1200&amp;q=75&amp;auto=format 1200w" sizes="(max-width:820px) 100vw, 50vw" alt="Florista tras el mostrador, entre plantas" class="foto ancha" loading="lazy">
     <div>
       <h2>Ven a oler antes de elegir</h2>
       <p class="estado" id="estado"></p>
@@ -158,7 +168,7 @@
 
 <footer class="pie">
   <p class="firma">Tallo Largo</p>
-  <p>Sitio de demostración. La florería, sus direcciones, precios y datos de contacto son ficticios.</p>
+  <p>Sitio de demostración. La florería, sus direcciones, precios y datos de contacto son ficticios. Fotos de <a href="https://unsplash.com/es/licencia">Unsplash</a>.</p>
   <div class="hilera" id="hilera" aria-hidden="true"></div>
 </footer>
 
@@ -169,6 +179,6 @@
   <p class="acciones"><button class="boton" id="copiar" type="button">Copiar pedido</button><button class="boton linea" id="cerrar" type="button">Seguir armando</button></p>
 </dialog>
 <div class="aviso" id="aviso" role="status"></div>
-<script src="app.js"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>
